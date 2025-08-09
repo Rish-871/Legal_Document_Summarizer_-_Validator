@@ -1,0 +1,10 @@
+category,keywords,example,risks,suggestions
+Payment Terms,payment,Payment due within 30 days of invoice,Risk of ambiguous due dates,Specify net terms and late fees
+Termination,terminate;expiry,Either party may terminate with 30 days' notice,Risk of unilateral termination,Clarify cause and convenience termination
+Liability,liability;unlimited liability,The supplier has unlimited liability for all damages,High risk due to unlimited liability,Cap liability to fees and exclude indirect damages
+Intellectual Property,intellectual property;IP,All IP created shall be owned by the client,Risk if assignment not clear,Define background vs foreground IP and license back
+Confidentiality,confidential;NDA,Parties shall keep information confidential for 5 years,Risk of perpetual obligations,Define scope, duration, and exclusions
+Dispute Resolution,arbitration;dispute;venue,Disputes resolved by arbitration in NY,Risk of unfavorable venue,Choose neutral venue and governing rules
+Governing Law,governing law;jurisdiction,This agreement is governed by CA law,Risk if foreign law,Select mutually acceptable jurisdiction
+Indemnity,indemnify;indemnification,Vendor shall indemnify client for third-party claims,Risk of broad indemnity,Limit to third-party IP infringement and negligence
+
